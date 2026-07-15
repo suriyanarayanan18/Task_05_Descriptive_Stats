@@ -1,0 +1,16 @@
+# Dataset files are stored locally only
+data/cume.pdf
+data/*.csv
+
+# Python-generated files
+__pycache__/
+*.pyc
+
+# Local Python environment
+.venv/
+venv/
+
+# VS Code and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
